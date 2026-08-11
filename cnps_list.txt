@@ -1,0 +1,501 @@
+Sambucus nigra
+Sambucus racemosa
+Agave deserti
+Chlorogalum pomeridianum
+Hesperoyucca whipplei
+Yucca brevifolia
+Carpobrotus
+Mesembryanthemum nodiflorum
+Allium
+Amaranthus
+Malosma laurina
+Rhus integrifolia
+Schinus molle
+Schinus terebinthifolius
+Toxicodendron diversilobum
+Apiastrum angustifolium
+Apium graveolens
+Conium maculatum
+Daucus pusillus
+Eryngium
+Foeniculum vulgare
+Heracleum maximum
+Lomatium dasycarpum
+Sanicula arguta
+Sanicula bipinnatifida
+Sanicula crassicaulis
+Tauschia
+Torilis arvensis
+Apocynum androsaemifolium
+Apocynum cannabinum
+Asclepias
+Hedera
+Washingtonia robusta
+Achillea millefolium
+Achyrachaena mollis
+Acourtia microcephala
+Agoseris retrorsa
+Ambrosia acanthicarpa
+Ambrosia chamissonis
+Ambrosia psilostachya
+Ambrosia salsola
+Artemisia californica
+Artemisia douglasiana
+Artemisia dracunculus
+Artemisia tridentata
+Baccharis pilularis
+Baccharis salicifolia
+Blennosperma nanum
+Brickellia californica
+Carduus pycnocephalus
+Centaurea melitensis
+Centaurea solstitialis
+Centromadia pungens
+Chaenactis
+Cirsium arvense
+Cirsium occidentale
+Cirsium vulgare
+Conyza canadensis
+Corethrogyne filaginifolia
+Cynara cardunculus
+Deinandra fasciculata
+Dittrichia graveolens
+Encelia californica
+Ericameria bloomeri
+Ericameria linearifolia
+Ericameria nauseosa
+Erigeron foliosus
+Eriophyllum confertiflorum
+Eriophyllum lanatum
+Euthamia occidentalis
+Gnaphalium palustre
+Hazardia squarrosa
+Helenium bigelovii
+Helianthus annuus
+Helminthotheca echioides
+Heterotheca grandiflora
+Heterotheca sessiliflora
+Holocarpha virgata
+Isocoma menziesii
+Lactuca serriola
+Lasthenia
+Layia glandulosa
+Lepidospartum squamatum
+Leptosyne bigelovii
+Madia elegans
+Malacothrix coulteri
+Malacothrix saxatilis
+Matricaria discoidea
+Pseudognaphalium bioletti
+Pseudognaphalium californicum
+Pseudognaphalium luteoalbum
+Pseudognaphalium microcephalum
+Pseudognaphalium stramineum
+Rafinesquia californica
+Senecio aronicoides
+Senecio flaccidus
+Senecio triangularis
+Senecio vulgaris
+Silybum marianum
+Sonchus asper
+Sonchus oleraceus
+Stephanomeria virgata
+Uropappus lindleyi
+Wyethia
+Xanthium
+Azolla filiculoides
+Berberis aquifolium
+Alnus rhombifolia
+Corylus cornuta
+Woodwardia fimbriata
+Amsinckia
+Cryptantha
+Cynoglossum grande
+Emmenanthe penduliflora
+Eriodictyon californicum
+Eriodictyon crassifolium
+Pectocarya setosa
+Phacelia
+Athysanus pusillus
+Barbarea orthoceras
+Boechera
+Brassica nigra
+Cakile maritima
+Capsella bursa-pastoris
+Caulanthus inflatus
+Erysimum capitatum
+Hirschfeldia incana
+Nasturtium officinale
+Raphanus sativus
+Sisymbrium orientale
+Stanleya pinnata
+Streptanthus tortuosus
+Thysanocarpus
+Cylindropuntia bigelovii
+Opuntia basilaris
+Opuntia littoralis
+Calycanthus occidentalis
+Lonicera interrupta
+Lonicera involucrata
+Lonicera subspicata
+Minuartia douglasii
+Silene gallica
+Silene laciniata
+Allenrolfea occidentalis
+Atriplex canescens
+Atriplex semibaccata
+Chenopodium album
+Chenopodium californicum
+Chenopodium murale
+Extriplex [Atriplex] californica
+Salsola tragus
+Suaeda nigra
+Suaeda taxifolia
+Peritoma arborea
+Calystegia
+Convolvulus arvensis
+Cuscuta californica
+Cornus nuttallii
+Cornus sericea
+Crassula connata
+Dudleya cymosa
+Dudleya pulverulenta
+Sedum spathulifolium
+Cucurbita foetidissima
+Marah fabacea
+Calocedrus decurrens
+Hesperocyparis
+Juniperus californica
+Juniperus occidentalis
+Sequoiadendron giganteum
+Sequoia sempervirens
+Bolboschoenus maritimus
+Carex
+Cyperus eragrostis
+Eleocharis macrostachya
+Eleocharis parishii
+Schoenoplectus americanus
+Datisca glomerata
+Pteridium aquilinum
+Dipsacus fullonum
+Dipsacus sativus
+Dryopteris arguta
+Polystichum
+Ephedra viridis
+Equisetum arvense
+Equisetum laevigatum
+Arbutus menziesii
+Arctostaphylos
+Gaultheria shallon
+Kalmia polifolia
+Pterospora andromedea
+Rhododendron columbianum
+Rhododendron macrophyllum
+Rhododendron occidentale
+Vaccinium ovatum
+Vaccinium parvifolium
+Chamaesyce albomarginata
+Croton californicus
+Eremocarpus setiger
+Euphorbia 
+Ricinus communis
+Acacia dealbata
+Acmispon [Lotus]
+Amorpha californica
+Astragalus
+Cercis occidentalis
+Cytisus scoparius
+Genista monspessulana
+Lathyrus latifolius
+Lathyrus sulphureus
+Lathyrus vestitus
+Lupinus
+Medicago polymorpha
+Melilotus alba
+Melilotus indica
+Pickeringia montana
+Prosopis glandulosa
+Psorothamnus spinosus
+Robinia pseudoacacia
+Senegalia greggii
+Spartium junceum
+Thermopsis californica
+Trifolium
+Vicia sativa
+Vicia villosa
+Chrysolepis chrysophylla
+Chrysolepis sempervirens
+Notholithocarpus densiflorus
+Quercus agrifolia
+Quercus berberidifolia
+Quercus chrysolepis
+Quercus douglasii
+Quercus garryana
+Quercus john-tuckeri
+Quercus kelloggii
+Quercus lobata
+Quercus vaccinifolia
+Quercus wislizeni
+Frankenia salina
+Ehrendorferia chrysantha
+Garrya
+Erodium botrys
+Erodium cicutarium
+Ribes aureum
+Ribes cereum
+Ribes malvaceum
+Ribes nevadense
+Ribes roezlii
+Nemophila maculata
+Nemophila menziesii
+Hypericum perforatum
+Iris douglasiana
+Iris macrosiphon
+Iris missouriensis
+Iris pseudacorus
+Sisyrinchium bellum
+Juglans californica
+Juglans hindsii 
+Juncus balticus
+Juncus bufonius
+Juncus mexicanus
+Juncus xiphioides
+Marrubium vulgare
+Monardella
+Pogogyne
+Prunella vulgaris
+Salvia apiana
+Salvia columbariae
+Salvia leucophylla
+Salvia mellifera
+Salvia sonomensis
+Stachys
+Trichostema lanatum
+Umbellularia californica
+Calochortus
+Erythronium
+Fritillaria
+Lilium humboldtii
+Lilium pardalinum
+Limnanthes alba
+Linaria dalmatica
+Mentzelia laevicaulis
+Lythrum hyssopifolia
+Lythrum salicaria
+Eremalche rotundifolia
+Fremontodendron californicum
+Malacothamnus
+Malva parviflora
+Sidalcea
+Marsilea vestita
+Toxicoscordion fremontii
+Veratrum californicum
+Calandrinia ciliata
+Calyptridium monandrum
+Calyptridium umbellatum
+Claytonia parviflora
+Claytonia perfoliata
+Ficus carica
+Morella californica
+Lysimachia arvensis 
+Eucalyptus camaldulensis
+Eucalyptus globulus
+Abronia
+Fraxinus dipetala
+Fraxinus latifolia
+Camissonia campestris
+Camissoniopsis cheiranthifolia
+Camissoniopsis hirtella
+Chamerion angustifolium
+Clarkia
+Epilobium canum
+Epilobium ciliatum
+Eremothera boothii
+Gayophytum diffusum
+Corallorhiza maculata
+Epipactis gigantea
+Platanthera dilatata
+Castilleja affinis
+Castilleja applegatei martinii
+Castilleja exserta
+Castilleja miniata
+Castilleja subinclusa
+Cordylanthus rigidus
+Orobanche fasciculata
+Pedicularis densiflora
+Oxalis oregana
+Oxalis pes-caprae
+Argemone munita
+Dendromecon rigida
+Dicentra formosa
+Eschscholzia californica
+Platystemon californicus
+Diplacus aurantiacus
+Diplacus calycinus
+Diplacus longiflorus
+Erythranthe guttata
+Abies concolor/lowiana
+Abies magnifica
+Pinus attenuata
+Pinus contorta
+Pinus jeffreyi
+Pinus lambertiana
+Pinus monophylla
+Pinus ponderosa
+Pinus radiata
+Pinus sabiniana
+Pseudotsuga menziesii
+Tsuga mertensiana
+Antirrhinum multiflorum
+Collinsia heterophylla
+Collomia grandiflora
+Keckiella
+Penstemon centranthifolius
+Penstemon heterophyllus
+Plantago erecta
+Plantago lanceolata
+Plantago major
+Triphysaria eriantha
+Veronica anagallis-aquatica
+Veronica peregrina xalapensis
+Platanus racemosa
+Aegilops
+Ammophila arenaria
+Arundo donax
+Avena
+Briza
+Bromus carinatus
+Bromus diandrus
+Bromus hordeaceus
+Bromus madritensis rubens
+Bromus tectorum
+Cynodon dactylon
+Distichlis spicata
+Elymus caput-medusae
+Elymus condensatus
+Elymus elymoides
+Elymus glaucus
+Elymus triticoides
+Festuca arundinacea
+Festuca californica
+Festuca idahoensis
+Festuca rubra
+Hordeum marinum
+Hordeum murinum
+Koeleria macrantha
+Lamarckia aurea
+Lolium multiflorum
+Melica californica
+Melica imperfecta
+Pennisetum setaceum
+Poa bulbosa
+Poa pratensis
+Poa secunda
+Polypogon monspeliensis
+Stipa hymenoides
+Stipa miliacea
+Stipa pulchra
+Vulpia
+Allophyllum glutinosum
+Eriastrum signatum
+Gilia capitata abrotanifolia
+Gilia ochroleuca
+Gilia tricolor
+Ipomopsis aggregata
+Leptosiphon aureus
+Leptosiphon parviflorus
+Linanthus pungens
+Saltugilia splendens
+Polygala cornuta
+Eriogonum cinereum
+Eriogonum elongatum
+Eriogonum fasciculatum
+Eriogonum nudum
+Eriogonum parvifolium
+Eriogonum
+Eriogonum umbellatum
+Polygonum aviculare depressum
+Rumex acetosella
+Rumex crispus
+Polypodium
+Portulaca oleracea
+Primula hendersonii
+Primula jeffreyi
+Adiantum aleuticum
+Adiantum jordanii
+Aspidotis densa
+Pellaea andromedifolia
+Pellaea mucronata
+Pentagramma triangularis
+Aconitum columbianum
+Aquilegia formosa
+Clematis lasiantha
+Clematis ligusticifolia
+Delphinium cardinale
+Delphinium nudicaule
+Delphinium parishii
+Delphinium parryi
+Ranunculus occidentalis
+Ceanothus
+Frangula californica tomentella
+Rhamnus crocea
+Rhamnus ilicifolia
+Adenostoma fasciculatum
+Cercocarpus betuloides
+Cercocarpus ledifolius
+Chamaebatia foliolosa
+Drymocallis glandulosa
+Heteromeles arbutifolia
+Holodiscus discolor
+Oemleria cerasiformis
+Prunus emarginata
+Prunus ilicifolia
+Prunus virginiana
+Purshia tridentata
+Rosa californica
+Rosa gymnocarpa
+Rubus armeniacus
+Rubus parviflorus
+Rubus spectabilis
+Rubus ursinus
+Cephalanthus occidentalis
+Galium andrewsii
+Galium aparine
+Galium
+Maianthemum racemosum
+Populus fremontii
+Populus tremuloides
+Populus trichocarpa
+Salix
+Acer glabrum
+Acer macrophyllum
+Acer negundo
+Aesculus californica
+Darlingtonia californica
+Anemopsis californica
+Heuchera micrantha
+Scrophularia californica
+Verbascum thapsus
+Ailanthus altissima
+Datura wrightii
+Nicotiana glauca
+Solanum douglasii
+Solanum elaeagnifolium
+Solanum xanti
+Tamarix
+Taxus brevifolia
+Bloomeria crocea
+Brodiaea
+Dichelostemma capitatum
+Triteleia hyacinthina
+Triteleia laxa
+Typha
+Urtica dioica holosericea
+Verbena lasiostachys
+Viola purpurea
+Arceuthobium campylopodum
+Phoradendron leucarpum tomentosum
+Vitis californica
+Athyrium filix-femina
+Larrea tridentata
+Tribulus terrestris
